@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* TipTally palette, matching the logo */
+@theme {
+  --color-teal: #0d9488;
+  --color-teal-dark: #0f766e;
+  --color-teal-soft: #e6f5f3;
+  --color-coral: #ff6b57;
+  --color-coral-soft: #ffe5e1;
+  --color-ink: #18181b;
+}
+
+body {
+  background: var(--color-teal-soft);
+}
